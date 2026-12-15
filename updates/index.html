@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Updates — Solanum</title>
-<meta name="description" content="Release notes for Capsid and Nidus.">
+<meta name="description" content="Release notes for Nidus and Capsid.">
 <link rel="canonical" href="https://solanum.ltd/updates/">
 <link rel="icon" type="image/svg+xml" href="../assets/solanum-glyph.svg">
 <meta property="og:title" content="Updates — Solanum">
-<meta property="og:description" content="Release notes for Capsid and Nidus.">
+<meta property="og:description" content="Release notes for Nidus and Capsid.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://solanum.ltd/updates/">
 <meta name="theme-color" content="#FAF9F5">
@@ -35,8 +35,8 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
       <span style="font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-size: 20px; line-height: 24px; letter-spacing: 0.17em">SOLANUM</span>
     </a>
     <nav aria-label="Software" style="display: flex; gap: 8px">
-      <a href="../capsid/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Capsid</a>
       <a href="../nidus/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Nidus</a>
+      <a href="../capsid/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Capsid</a>
       <a href="../updates/" aria-current="page" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: underline; text-underline-offset: 6px; font-size: 15px; line-height: 23px; font-weight: 500">Updates</a>
     </nav>
   </header>
@@ -45,13 +45,400 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
     <section style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 72px clamp(20px, 5vw, 64px) 80px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
       <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 11px; line-height: 16px; letter-spacing: 0.08em; text-transform: uppercase; color: #73726C">Release notes</div>
       <h1 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(40px, 5vw, 64px); line-height: 1.1">Updates</h1>
-      <p style="margin: 0; max-width: 520px; font-size: 20px; line-height: 32px; text-wrap: pretty">What changed in Capsid and Nidus, newest first.</p>
+      <p style="margin: 0; max-width: 520px; font-size: 20px; line-height: 32px; text-wrap: pretty">What changed in Nidus and Capsid, newest first.</p>
       <nav aria-label="On this page" style="display: flex; flex-wrap: wrap; gap: 8px 24px">
-        <a href="#capsid" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">Capsid</a>
         <a href="#nidus" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">Nidus</a>
+        <a href="#capsid" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">Capsid</a>
       </nav>
     </section>
 
+    <section id="nidus" style="border-top: 1px solid rgba(31, 30, 29, 0.15)">
+      <div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 80px clamp(20px, 5vw, 64px) 48px; display: flex; flex-direction: column; gap: 40px">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+          <div style="display: flex; align-items: center; gap: 20px">
+            <img src="../assets/nidus-icon.png" alt="" style="width: 64px; height: 64px; border-radius: 22%; display: block">
+            <h2 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(34px, 4.2vw, 48px); line-height: 1.15">Nidus</h2>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
+            <a href="../nidus/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">About Nidus <span aria-hidden="true">&rarr;</span></a>
+            <a href="https://github.com/samporter14/nidus/releases" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">All releases on GitHub <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column">
+          <article id="nidus-0-8-5" class="notes" style="padding:24px;border:1px solid rgba(31,30,29,.15);border-radius:12px;background:#fff;margin-bottom:8px">
+<div style="font:12px/20px 'SF Mono',monospace;color:#73726C">December 13, 2026 · Nidus 0.8.5</div>
+<h3 style="font:400 28px/1.2 Georgia,serif;margin:12px 0 20px">What counted as Work, and why.</h3>
+<ul><li><strong>Review Work.</strong> See what counted as Work today or over the last 7 or 30 days, with the time and the rule behind each line. Change one and the new Work total shows first. Blocking never changes.</li>
+<li><strong>Search your days.</strong> The magnifying glass beside Activity&rsquo;s title finds pages, documents, coding projects, session goals and labelled time away across every day kept on your Mac.</li>
+<li><strong>A lab log.</strong> Export a day as Markdown: sessions, time by category, top documents with links, projects and time away.</li>
+<li><strong>Undo and saved choices.</strong> Undo the last Count as choice, and browse every choice you have made, A to Z or most recent first.</li>
+<li><strong>Smaller.</strong> The screenshot code is out of the app you install, and the Control Center controls are gone: they couldn&rsquo;t start or end a session. The menu bar does both.</li></ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.8.5">Full Nidus 0.8.5 release notes →</a></p>
+</article>
+          <article id="nidus-0-8-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.8.4</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 13, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Fixes from an outside review.</strong> &ldquo;until 3:30&rdquo; is a real end time, updating during a strict session works, and allow lists never block localhost.</li>
+<li><strong>Safer links.</strong> A nidus:// link never opens documents, pages or apps, never runs Shortcuts, and can&rsquo;t ask for strict mode.</li>
+<li><strong>Counting fixes.</strong> Coding projects and document names no longer stick after you leave them, and &ldquo;In focus&rdquo; includes the session running now.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.8.4" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-8-3" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.8.3</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 13, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>History survives a bad file.</strong> If the history file can&rsquo;t be opened for a while, new sessions are held and retried instead of replacing your history.</li>
+<li><strong>Clear History clears everything,</strong> backups and recovery copies included, and names any file it couldn&rsquo;t remove.</li>
+<li><strong>No double-counted time away.</strong> Labels avoid time a focus session already recorded, so Work can&rsquo;t add up to more than the clock.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.8.3" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-8-2" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.8.2</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 10, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>A flip clock in the menu bar.</strong> Settings → Menu bar during a session → Flip clock shows the minutes left on small split-flap tiles. It flips once per changed digit, and not at all with Reduce Motion.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.8.2" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-8-1" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.8.1</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 7, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>A full review of 0.8.0.</strong> &ldquo;Where were you?&rdquo; is off until you choose a threshold, the widget starts again, and the end-of-day card waits until you&rsquo;re at the Mac.</li>
+<li><strong>Change what a session blocks</strong> from the popover&rsquo;s &ldquo;Blocks …&rdquo; menu, right where you start.</li>
+<li><strong>A calmer day ribbon</strong> on fragmented days, and a Count as menu that says why something counts where it does.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.8.1" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-8-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.8.0</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 3, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Where were you?</strong> Label time away from the Mac as Bench, Meeting, Seminar or Lunch, and it counts toward that label&rsquo;s category. It never counts as focus.</li>
+<li><strong>End of day.</strong> At 5:30 PM on weekdays a card sums up the day, and takes tomorrow&rsquo;s first step.</li>
+<li><strong>Calendar in Activity.</strong> Your events sit above the day&rsquo;s ribbon on the same clock, read while Activity is open and never stored.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.8.0" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-7-2" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.7.2</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 2, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Daily allowances.</strong> Give a category a daily allowance, say 30 minutes of News. A card says when you reach it, once a day. It never blocks anything.</li>
+<li><strong>Count as for coding projects,</strong> so a project can count as Work while Terminal stays Uncategorized.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.7.2" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-7-1" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.7.1</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 26, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Coding time by project.</strong> Xcode, VS Code, Cursor, Terminal and iTerm are read for the project you&rsquo;re in. Only the project name is kept.</li>
+<li><strong>Trends and daily targets.</strong> Each category over the last month or quarter, and a daily target for Work or any category.</li>
+<li><strong>One palette.</strong> Clay marks focus and nothing else, and every category keeps its colour. Includes 0.7.0&rsquo;s visual polish, and a large Today widget.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.7.1" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-9" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.9</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 20, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Categories have roles:</strong> Work, Neutral or Distracting. Mail, Messaging and AI chat start as Neutral.</li>
+<li><strong>See what&rsquo;s blocked</strong> before you start, and get a &ldquo;Block this?&rdquo; offer for a site you keep drifting to.</li>
+<li><strong>Snoozing costs more each time</strong> the same item is snoozed in a session.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.9" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-8" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.8</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 14, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Cleaner addresses.</strong> Web addresses are kept without their query string, fragment or sign-in details.</li>
+<li><strong>Nothing lost to a bad file.</strong> A day that can&rsquo;t be read is kept beside the new one, and failed saves are retried.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.8" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-7" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.7</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 13, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Snappier Activity.</strong> Week and Month build with less memory, and changing a category no longer rereads your activity files.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.7" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-6" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.6</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 13, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Sort uncategorized.</strong> A card lists the longest uncategorized apps and websites so you can put each in Work or a category, without changing what gets blocked.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.6" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+<article id="nidus-0-6-5" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.5</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 6, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>All-day Activity.</strong> Nidus now records which app, website or document was in front, and when, all day. Time stops at your last input after five minutes idle. Days are kept on your Mac for 90 days by default.</li>
+<li><strong>A two-part menu bar.</strong> A smaller Focus starter up top, and Today under it: time at the Mac and in focus, a category split, a mini ribbon and your top three.</li>
+<li><strong>Four ways to read a day.</strong> A day ribbon by category, seven days of bars against the week before, a weekday-by-hour grid, and a click into any app for its sites and files.</li>
+<li><strong>Drift.</strong> What pulled you away: three minutes on something, then three minutes on a distraction straight after.</li>
+<li><strong>Nidus Today, in widgets and Shortcuts.</strong> A widget with today's Work, distracting and other time, and two new actions: Get Today's Activity and How Much Work Today.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.5" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.4</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 6, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Your day by category.</strong> The ribbon reads as a few clear blocks; short interruptions fold into what they interrupted.</li>
+<li><strong>Week at a glance and hour by hour.</strong> A stacked bar per day for the last seven days, and a weekday-by-hour grid of Work against distraction.</li>
+<li><strong>Inside an app.</strong> Click an app to open its sites and pages, or its files.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.4" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-3" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.3</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 6, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Documents and Websites are separate.</strong> Documents lists real files plus Google Docs, Sheets and Slides and Office on the web. Other pages rank by site under Websites.</li>
+<li><strong>Memory stays steady with Settings open.</strong> Nidus no longer redraws everything when nothing has changed.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.3" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-2" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.2</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 5, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>More accurate numbers.</strong> Idle time, focus after sleep, pages with the same title, partly recorded sessions and Count as overrides are all counted correctly now.</li>
+<li><strong>Longer days.</strong> A day holds 8,192 stretches, up from 2,048.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.2" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-1" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.1</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 5, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Two-part menu bar.</strong> Focus up top, Today underneath.</li>
+<li><strong>Work and Count as.</strong> A Work group counts time and is never blocked. Right-click any row to count it as Work, a category or Uncategorized; this changes Activity, never blocking.</li>
+<li><strong>Categories in Activity.</strong> Time and share per category, on days already recorded too.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.1" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-6-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.0</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 5, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Activity covers your whole day.</strong> Apps, websites and documents, drawn to clock scale with your focus sessions above.</li>
+<li><strong>One ranked list.</strong> Apps, Websites and Documents by day, week or month. Click a row to open it again.</li>
+<li><strong>Export.</strong> The activity CSV now has one row per stretch. Its columns have changed.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.0" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-5-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.5.0</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 31, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Strict sessions hold.</strong> Nidus won't quit during one, and comes back within seconds if it's killed.</li>
+<li><strong>A countdown the clock can't move.</strong> Changing the Mac's time no longer shortens a session, snooze or break.</li>
+<li><strong>It says what it covers,</strong> and offers to block browsers it can't watch, like Firefox or Arc, as whole apps.</li>
+<li><strong>Focus filters, a widget and Control Center controls.</strong> Turning on a Focus can start a setup.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.5.0" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-4-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.4.4</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 27, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>A session preview.</strong> See the resolved length, blocked categories and break in the composer, with details a click away.</li>
+<li><strong>One choice of length.</strong> Duration clauses in a goal no longer fight the Length menu.</li>
+<li><strong>Pick up next time.</strong> Optional next-step notes are available after at least 60 seconds focused, including unnamed sessions.</li>
+<li><strong>A familiar finish.</strong> Solanum finish cards and shared buttons bring a more consistent feel.</li>
+</ul>
+<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.4.4" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="nidus-0-3-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.3.0</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 6, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>Nidus 0.3.0 lets assistants, launchers and Shortcuts drive focus sessions, with real answers.</p>
+<ul>
+<li><strong>Shortcuts.</strong> Start Focus can start a saved setup. New: Add Focus Time, which says how many minutes it actually added. Get Focus Status now says whether a session is running, paused or on a break, whether it's open-ended or strict, and whether it's blocking right now.</li>
+<li><strong>For scripts and assistants.</strong> Run Nidus Command takes one JSON request (status, setups, start, addTime, end) and answers in JSON. A retry with the same request id gets the first answer back instead of doing it twice.</li>
+<li><strong>Launch links.</strong> Right-click a setup and choose Copy Launch Link for a <code>nidus://</code> link that starts just that setup, by id, so renaming it doesn't break the link.</li>
+<li><strong>Optional extras</strong> in the repository's <code>integrations</code> folder: Raycast Quicklinks, and a small assistant skill (for ChatGPT on your Mac, Codex and similar) that starts a setup, adds time or says how long is left.</li>
+<li><strong>docs/automation.md</strong> covers Shortcuts, links, Raycast, Alfred, BetterTouchTool and the JSON command.</li>
+</ul>
+<p>The same rules apply however a session is started: a strict session can't be ended from outside, a start never replaces a session that's on, and asking for status changes nothing. Nidus still never connects to the internet.</p>
+            </div>
+          </article>
+          <article id="nidus-0-2-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.2.0</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 5, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>Nidus 0.2.0 is the biggest update yet.</p>
+<ul>
+<li><strong>Setups.</strong> Save what you start often, like "Deep work: 90 minutes, only Xcode, strict", and start it in one click from the popover or the right-click menu.</li>
+<li><strong>Schedules.</strong> "Weekdays, 9 to 12" starts a session on its own. A card a minute before lets you skip it or start now.</li>
+<li><strong>Any length.</strong> Type it: "40", "1h30", "until 3:30". Or end a session when your next calendar event starts (Calendar access is asked the first time, and read only on this Mac).</li>
+<li><strong>Part of a site.</strong> Block <code>youtube.com/shorts</code> or <code>reddit.com/r/all</code> and leave the rest.</li>
+<li><strong>Brave and Chromium</strong> join Safari, Chrome and Opera Air.</li>
+<li><strong>A pause before a snooze.</strong> Settings can make Snooze wait 10 or 30 seconds first.</li>
+<li><strong>Shortcuts and links.</strong> Start Focus, End Focus, Toggle Focus and Get Focus Status in Shortcuts, plus <code>nidus://start</code>, <code>end</code>, <code>toggle</code> and <code>popover</code> links. A strict session can't be ended by either.</li>
+<li><strong>Stats.</strong> Export your history as CSV or JSON, a recap card on Mondays, and a calmer Stats page.</li>
+<li><strong>Quitting puts tabs back.</strong> Quit mid-session and blocked tabs return to their pages; they're blocked again when Nidus opens.</li>
+<li><strong>A new look in places.</strong> Settings in toolbar tabs, the popover shows when a session ends and how often something was blocked, and the finish card asks "Did you finish?" first.</li>
+</ul>
+            </div>
+          </article>
+          <article id="nidus-0-1-5" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.5</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 2, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>Tells Bench when a focus session runs, so Bench can hold its "Finished" cards until you're done. Only whether a session runs and until when; nothing leaves your Mac.</p>
+            </div>
+          </article>
+          <article id="nidus-0-1-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.4</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 1, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>Signed with a stable certificate, so macOS keeps Nidus's permission to control your browsers across updates. Say OK once more on this version.</p>
+            </div>
+          </article>
+          <article id="nidus-0-1-3" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.3</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li>The popover, cards and Settings now use the Mac's own controls: a Liquid Glass popover and cards, and Settings laid out like System Settings. Clay stays as the accent.</li>
+<li>Fixed: cards at the top of the screen (something blocked, a session finished, a browser needing permission) never appeared.</li>
+</ul>
+            </div>
+          </article>
+          <article id="nidus-0-1-2" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.2</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>Pressing Start now asks macOS for permission to control each open browser Nidus hasn't been allowed yet, so blocked websites are blocked from the first session.</p>
+            </div>
+          </article>
+          <article id="nidus-0-1-1" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.1</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>The popover resizes between a new session and a running one.</p>
+            </div>
+          </article>
+          <article id="nidus-0-1-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.0</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<p>The first standalone Nidus: a menu bar app for macOS 27 on Apple silicon.</p>
+<ul>
+<li>Click the glyph in the menu bar to start a session: a goal, a length, the categories to block.</li>
+<li>Blocked apps quit (or hide); blocked websites in Safari, Chrome and Opera Air go to a quiet page until the session ends.</li>
+<li>Cards at the top of the screen say what was blocked and how the session went. Strict mode, breaks, Focus modes through Shortcuts, and stats.</li>
+<li>Local focus controls, in Ivory and Slate. See <a href="../privacy/">Privacy</a> for current data handling.</li>
+</ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
     <section id="capsid" style="border-top: 1px solid rgba(31, 30, 29, 0.15)">
       <div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 80px clamp(20px, 5vw, 64px) 48px; display: flex; flex-direction: column; gap: 40px">
         <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
@@ -66,14 +453,53 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
         </div>
         <span id="bench" aria-hidden="true"></span>
         <div style="display: flex; flex-direction: column">
-<article id="capsid-1-1-6" class="notes" style="padding:24px;border:1px solid rgba(31,30,29,.15);border-radius:12px;background:#fff;margin-bottom:8px">
-<div style="font:12px/20px 'SF Mono',monospace;color:#73726C">November 14, 2026 · Capsid 1.1.6</div>
-<h3 style="font:400 28px/1.2 Georgia,serif;margin:12px 0 20px">Unpair means unpaired.</h3>
-<ul><li><strong>Unpairing a phone takes effect at once.</strong> Remove a device in Settings → Phone, or unpair from the phone itself, and it can't reach your Mac from that moment, even if Capsid couldn't save its list of devices. It stays removed after Capsid restarts, and a photo or message still uploading from that device is stopped before it reaches the session.</li>
-<li><strong>Quitting won't lose a Working Note.</strong> If a note you just typed couldn't be saved, Capsid asks before quitting, as it already did for Shelf legends. Cancel keeps Capsid open with your text still in the panel.</li>
-<li><strong>Smaller fixes.</strong> Ask Another Model no longer marks a new answer Sent when the last one was still being sent. Closing the Shelf stops its search and its thumbnails, so old results don't come back. The Browser window's button now says Open in Browser, because it opens your default browser.</li></ul>
-<p><a href="https://github.com/samporter14/bench/releases/tag/v1.1.6">Full Capsid 1.1.6 release notes →</a></p>
+          <article id="capsid-retired" class="notes" style="padding:24px;border:1px solid rgba(31,30,29,.15);border-left:3px solid #D97757;border-radius:12px;background:#fff;margin-bottom:8px">
+<div style="font:12px/20px 'SF Mono',monospace;color:#73726C">December 2026 · Capsid retires</div>
+<h3 style="font:400 28px/1.2 Georgia,serif;margin:12px 0 20px">Goodbye, Capsid.</h3>
+<p>Anthropic is moving Claude Science into the Claude app, and the standalone Claude Science app closes on December 16, 2026 (January 8, 2027 on Enterprise plans). Capsid was built on the standalone app, so it stops working when that app closes. There won&rsquo;t be a successor. Capsid 1.1.8, below, is the last release, and its source stays on GitHub.</p>
+<p>Anthropic says chats, projects and artifacts from the standalone app don&rsquo;t move into Claude on their own, so save anything you want to keep. Files you kept with Capsid stay in the folders you chose.</p>
+<p><a href="https://claude.com/changelog/claude-science-moving-into-claude">Anthropic&rsquo;s notice →</a></p>
 </article>
+          <article id="capsid-1-1-8" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Capsid 1.1.8</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Dec 3, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Specimen moments.</strong> Three small animations answer what just happened, once each, and then rest: a capsid assembles face by face when a session completes, a T4 phage lands when your reply goes, and a plaque clears when a session stops with an error.</li>
+<li><strong>Off when it should be:</strong> with Reduce Motion, while nobody&rsquo;s at the Mac, or with Settings → Specimens → Answer with a specimen moment switched off.</li>
+</ul>
+<p><a href="https://github.com/samporter14/bench/releases/tag/v1.1.8" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+          <article id="capsid-1-1-7" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Capsid 1.1.7</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 19, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Claude Science 0.1.73&rsquo;s new approval cards.</strong> Capsid names requests to save a file into your folder or to use a saved key, and code that auto mode held can only be denied away from your Mac.</li>
+<li><strong>Save All</strong> prefixes files that programs open by themselves, such as .Rprofile, with _, as Claude Science does.</li>
+</ul>
+<p><a href="https://github.com/samporter14/bench/releases/tag/v1.1.7" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
+<article id="capsid-1-1-6" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
+            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Capsid 1.1.6</h3>
+              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 14, 2026</div>
+            </div>
+            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
+<ul>
+<li><strong>Unpairing a phone takes effect at once.</strong> Remove a device in Settings → Phone, or unpair from the phone itself, and it can't reach your Mac from that moment, even if Capsid couldn't save its list of devices. It stays removed after Capsid restarts, and a photo or message still uploading from that device is stopped before it reaches the session.</li>
+<li><strong>Quitting won't lose a Working Note.</strong> If a note you just typed couldn't be saved, Capsid asks before quitting, as it already did for Shelf legends. Cancel keeps Capsid open with your text still in the panel.</li>
+<li><strong>Smaller fixes.</strong> Ask Another Model no longer marks a new answer Sent when the last one was still being sent. Closing the Shelf stops its search and its thumbnails, so old results don't come back. The Browser window's button now says Open in Browser, because it opens your default browser.</li>
+</ul>
+<p><a href="https://github.com/samporter14/bench/releases/tag/v1.1.6" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
+            </div>
+          </article>
           <article id="capsid-1-1-5" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
             <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
               <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Capsid 1.1.5</h3>
@@ -530,231 +956,6 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
         </div>
       </div>
     </section>
-    <section id="nidus" style="border-top: 1px solid rgba(31, 30, 29, 0.15)">
-      <div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 80px clamp(20px, 5vw, 64px) 48px; display: flex; flex-direction: column; gap: 40px">
-        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
-          <div style="display: flex; align-items: center; gap: 20px">
-            <img src="../assets/nidus-icon.png" alt="" style="width: 64px; height: 64px; border-radius: 22%; display: block">
-            <h2 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(34px, 4.2vw, 48px); line-height: 1.15">Nidus</h2>
-          </div>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
-            <a href="../nidus/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">About Nidus <span aria-hidden="true">&rarr;</span></a>
-            <a href="https://github.com/samporter14/nidus/releases" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">All releases on GitHub <span aria-hidden="true">&rarr;</span></a>
-          </div>
-        </div>
-        <div style="display: flex; flex-direction: column">
-<article id="nidus-0-6-5" class="notes" style="padding:24px;border:1px solid rgba(31,30,29,.15);border-radius:12px;background:#fff;margin-bottom:8px">
-<div style="font:12px/20px 'SF Mono',monospace;color:#73726C">November 6, 2026 · Nidus 0.6.5</div>
-<h3 style="font:400 28px/1.2 Georgia,serif;margin:12px 0 20px">Your whole day, not only focus.</h3>
-<ul><li><strong>All-day Activity.</strong> Nidus now records which app, website or document was in front, and when, all day. Time stops at your last input after five minutes idle. Days are kept on your Mac for 90 days by default.</li>
-<li><strong>A two-part menu bar.</strong> A smaller Focus starter up top, and Today under it: time at the Mac and in focus, a category split, a mini ribbon and your top three.</li>
-<li><strong>Four ways to read a day.</strong> A day ribbon by category, seven days of bars against the week before, a weekday-by-hour grid, and a click into any app for its sites and files.</li>
-<li><strong>Drift.</strong> What pulled you away: three minutes on something, then three minutes on a distraction straight after.</li>
-<li><strong>Nidus Today, in widgets and Shortcuts.</strong> A widget with today's Work, distracting and other time, and two new actions: Get Today's Activity and How Much Work Today.</li></ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.5">Full Nidus 0.6.5 release notes →</a></p>
-</article>
-          <article id="nidus-0-6-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.4</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 6, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>Your day by category.</strong> The ribbon reads as a few clear blocks; short interruptions fold into what they interrupted.</li>
-<li><strong>Week at a glance and hour by hour.</strong> A stacked bar per day for the last seven days, and a weekday-by-hour grid of Work against distraction.</li>
-<li><strong>Inside an app.</strong> Click an app to open its sites and pages, or its files.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.4" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-6-3" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.3</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 6, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>Documents and Websites are separate.</strong> Documents lists real files plus Google Docs, Sheets and Slides and Office on the web. Other pages rank by site under Websites.</li>
-<li><strong>Memory stays steady with Settings open.</strong> Nidus no longer redraws everything when nothing has changed.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.3" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-6-2" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.2</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 5, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>More accurate numbers.</strong> Idle time, focus after sleep, pages with the same title, partly recorded sessions and Count as overrides are all counted correctly now.</li>
-<li><strong>Longer days.</strong> A day holds 8,192 stretches, up from 2,048.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.2" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-6-1" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.1</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 5, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>Two-part menu bar.</strong> Focus up top, Today underneath.</li>
-<li><strong>Work and Count as.</strong> A Work group counts time and is never blocked. Right-click any row to count it as Work, a category or Uncategorized; this changes Activity, never blocking.</li>
-<li><strong>Categories in Activity.</strong> Time and share per category, on days already recorded too.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.1" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-6-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.6.0</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Nov 5, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>Activity covers your whole day.</strong> Apps, websites and documents, drawn to clock scale with your focus sessions above.</li>
-<li><strong>One ranked list.</strong> Apps, Websites and Documents by day, week or month. Click a row to open it again.</li>
-<li><strong>Export.</strong> The activity CSV now has one row per stretch. Its columns have changed.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.6.0" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-5-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.5.0</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 31, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>Strict sessions hold.</strong> Nidus won't quit during one, and comes back within seconds if it's killed.</li>
-<li><strong>A countdown the clock can't move.</strong> Changing the Mac's time no longer shortens a session, snooze or break.</li>
-<li><strong>It says what it covers,</strong> and offers to block browsers it can't watch, like Firefox or Arc, as whole apps.</li>
-<li><strong>Focus filters, a widget and Control Center controls.</strong> Turning on a Focus can start a setup.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.5.0" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-4-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.4.4</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 27, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li><strong>A session preview.</strong> See the resolved length, blocked categories and break in the composer, with details a click away.</li>
-<li><strong>One choice of length.</strong> Duration clauses in a goal no longer fight the Length menu.</li>
-<li><strong>Pick up next time.</strong> Optional next-step notes are available after at least 60 seconds focused, including unnamed sessions.</li>
-<li><strong>A familiar finish.</strong> Solanum finish cards and shared buttons bring a more consistent feel.</li>
-</ul>
-<p><a href="https://github.com/samporter14/nidus/releases/tag/v0.4.4" style="display: inline-flex; align-items: center; min-height: 44px">Full release notes</a>.</p>
-            </div>
-          </article>
-          <article id="nidus-0-3-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.3.0</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 6, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>Nidus 0.3.0 lets assistants, launchers and Shortcuts drive focus sessions, with real answers.</p>
-<ul>
-<li><strong>Shortcuts.</strong> Start Focus can start a saved setup. New: Add Focus Time, which says how many minutes it actually added. Get Focus Status now says whether a session is running, paused or on a break, whether it's open-ended or strict, and whether it's blocking right now.</li>
-<li><strong>For scripts and assistants.</strong> Run Nidus Command takes one JSON request (status, setups, start, addTime, end) and answers in JSON. A retry with the same request id gets the first answer back instead of doing it twice.</li>
-<li><strong>Launch links.</strong> Right-click a setup and choose Copy Launch Link for a <code>nidus://</code> link that starts just that setup, by id, so renaming it doesn't break the link.</li>
-<li><strong>Optional extras</strong> in the repository's <code>integrations</code> folder: Raycast Quicklinks, and a small assistant skill (for ChatGPT on your Mac, Codex and similar) that starts a setup, adds time or says how long is left.</li>
-<li><strong>docs/automation.md</strong> covers Shortcuts, links, Raycast, Alfred, BetterTouchTool and the JSON command.</li>
-</ul>
-<p>The same rules apply however a session is started: a strict session can't be ended from outside, a start never replaces a session that's on, and asking for status changes nothing. Nidus still never connects to the internet.</p>
-            </div>
-          </article>
-          <article id="nidus-0-2-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.2.0</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 5, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>Nidus 0.2.0 is the biggest update yet.</p>
-<ul>
-<li><strong>Setups.</strong> Save what you start often, like "Deep work: 90 minutes, only Xcode, strict", and start it in one click from the popover or the right-click menu.</li>
-<li><strong>Schedules.</strong> "Weekdays, 9 to 12" starts a session on its own. A card a minute before lets you skip it or start now.</li>
-<li><strong>Any length.</strong> Type it: "40", "1h30", "until 3:30". Or end a session when your next calendar event starts (Calendar access is asked the first time, and read only on this Mac).</li>
-<li><strong>Part of a site.</strong> Block <code>youtube.com/shorts</code> or <code>reddit.com/r/all</code> and leave the rest.</li>
-<li><strong>Brave and Chromium</strong> join Safari, Chrome and Opera Air.</li>
-<li><strong>A pause before a snooze.</strong> Settings can make Snooze wait 10 or 30 seconds first.</li>
-<li><strong>Shortcuts and links.</strong> Start Focus, End Focus, Toggle Focus and Get Focus Status in Shortcuts, plus <code>nidus://start</code>, <code>end</code>, <code>toggle</code> and <code>popover</code> links. A strict session can't be ended by either.</li>
-<li><strong>Stats.</strong> Export your history as CSV or JSON, a recap card on Mondays, and a calmer Stats page.</li>
-<li><strong>Quitting puts tabs back.</strong> Quit mid-session and blocked tabs return to their pages; they're blocked again when Nidus opens.</li>
-<li><strong>A new look in places.</strong> Settings in toolbar tabs, the popover shows when a session ends and how often something was blocked, and the finish card asks "Did you finish?" first.</li>
-</ul>
-            </div>
-          </article>
-          <article id="nidus-0-1-5" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.5</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 2, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>Tells Bench when a focus session runs, so Bench can hold its "Finished" cards until you're done. Only whether a session runs and until when; nothing leaves your Mac.</p>
-            </div>
-          </article>
-          <article id="nidus-0-1-4" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.4</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Oct 1, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>Signed with a stable certificate, so macOS keeps Nidus's permission to control your browsers across updates. Say OK once more on this version.</p>
-            </div>
-          </article>
-          <article id="nidus-0-1-3" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.3</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<ul>
-<li>The popover, cards and Settings now use the Mac's own controls: a Liquid Glass popover and cards, and Settings laid out like System Settings. Clay stays as the accent.</li>
-<li>Fixed: cards at the top of the screen (something blocked, a session finished, a browser needing permission) never appeared.</li>
-</ul>
-            </div>
-          </article>
-          <article id="nidus-0-1-2" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.2</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>Pressing Start now asks macOS for permission to control each open browser Nidus hasn't been allowed yet, so blocked websites are blocked from the first session.</p>
-            </div>
-          </article>
-          <article id="nidus-0-1-1" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.1</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>The popover resizes between a new session and a running one.</p>
-            </div>
-          </article>
-          <article id="nidus-0-1-0" style="border-top: 1px solid rgba(31, 30, 29, 0.15); padding: 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px">
-            <div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 4px">
-              <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Nidus 0.1.0</h3>
-              <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Sep 29, 2026</div>
-            </div>
-            <div class="notes" style="flex: 999 1 420px; min-width: 0; max-width: 720px; font-size: 15px; line-height: 23px">
-<p>The first standalone Nidus: a menu bar app for macOS 27 on Apple silicon.</p>
-<ul>
-<li>Click the glyph in the menu bar to start a session: a goal, a length, the categories to block.</li>
-<li>Blocked apps quit (or hide); blocked websites in Safari, Chrome and Opera Air go to a quiet page until the session ends.</li>
-<li>Cards at the top of the screen say what was blocked and how the session went. Strict mode, breaks, Focus modes through Shortcuts, and stats.</li>
-<li>Local focus controls, in Ivory and Slate. See <a href="../privacy/">Privacy</a> for current data handling.</li>
-</ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 48px clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 32px">
@@ -767,8 +968,8 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
         </div>
       </div>
       <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 24px">
-        <a href="../capsid/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Capsid</a>
         <a href="../nidus/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Nidus</a>
+        <a href="../capsid/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Capsid</a>
         <a href="../updates/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Updates</a>
         <a href="https://github.com/samporter14" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">GitHub</a>
         <a href="mailto:hello@solanum.ltd" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Email</a>
