@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Solanum</title>
-<meta name="description" content="Solanum makes productivity software for scientists: Capsid, a native Mac app for Claude Science, and Nidus, a menu bar app that blocks distracting apps and websites and shows where your day went.">
+<meta name="description" content="Solanum makes small software for scientists. Its flagship, Nidus, is a Mac menu bar app that blocks the apps and websites that pull you away and shows where your day went.">
 <link rel="canonical" href="https://solanum.ltd/">
 <link rel="icon" type="image/svg+xml" href="assets/solanum-glyph.svg">
 <meta property="og:title" content="Solanum">
-<meta property="og:description" content="Solanum makes productivity software for scientists: Capsid, a native Mac app for Claude Science, and Nidus, a menu bar app that blocks distracting apps and websites and shows where your day went.">
+<meta property="og:description" content="Solanum makes small software for scientists. Its flagship, Nidus, is a Mac menu bar app that blocks the apps and websites that pull you away and shows where your day went.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://solanum.ltd/">
 <meta name="theme-color" content="#FAF9F5">
@@ -29,8 +29,8 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
       <span style="font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-size: 20px; line-height: 24px; letter-spacing: 0.17em">SOLANUM</span>
     </a>
     <nav aria-label="Software" style="display: flex; gap: 8px">
-      <a href="capsid/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Capsid</a>
       <a href="nidus/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Nidus</a>
+      <a href="capsid/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Capsid</a>
       <a href="updates/" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; color: #141413; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Updates</a>
     </nav>
   </header>
@@ -38,35 +38,64 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
   <main>
     <section style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 72px clamp(20px, 5vw, 64px) 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px; align-items: center">
       <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
-        <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 11px; line-height: 16px; letter-spacing: 0.08em; text-transform: uppercase; color: #73726C">Software for macOS</div>
-        <h1 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(44px, 6vw, 76px); line-height: 1.1; text-wrap: balance">Small software that takes root.</h1>
-        <p style="margin: 0; max-width: 520px; font-size: 20px; line-height: 32px; text-wrap: pretty">Solanum makes small, thoughtfully crafted software for scientists doing real work. Built not for profit, with privacy and the Mac in mind.</p>
-        <a href="#software" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 24px; margin-top: 8px; background: #141413; color: #FAF9F5; border-radius: 999px; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">See the software</a>
+        <img src="assets/nidus-icon.png" alt="Nidus icon: five ribbons pinwheeled inside a broken ring, on a yellow tile." style="width: 88px; height: 88px; border-radius: 22%; display: block">
+        <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 11px; line-height: 16px; letter-spacing: 0.08em; text-transform: uppercase; color: #73726C">Nidus &middot; macOS menu bar app</div>
+        <h1 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(44px, 6vw, 76px); line-height: 1.1; text-wrap: balance">Block what pulls you away. See where the day went.</h1>
+        <p style="margin: 0; max-width: 520px; font-size: 20px; line-height: 32px; text-wrap: pretty">Nidus blocks the apps and websites you choose, for as long as you say. All day, focused or not, it keeps an honest record of where your time actually goes, and it never leaves your Mac.</p>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 8px">
+          <a href="https://github.com/samporter14/nidus" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 24px; background: #141413; color: #FAF9F5; border-radius: 999px; text-decoration: none; font-size: 15px; line-height: 23px; font-weight: 500">Get Nidus on GitHub</a>
+          <a href="nidus/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">About Nidus <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #5E5D59">Nidus 0.8.5 &middot; Requires macOS 27 on Apple silicon &middot; Free</div>
       </div>
-      <div style="display: flex; justify-content: center">
-        <img src="assets/solanum-mark.svg" alt="The Solanum mark: five nodes inside a ring with a gap in it, and one node outside the gap." style="width: min(360px, 78%); height: auto; aspect-ratio: 1 / 1; display: block">
+      <img src="assets/nidus-activity-today.png" width="1280" height="1030" alt="Nidus Activity on Today: 7 hr 7 min at the Mac, 53 min in focus, and the day as a ribbon colored by category from 7 AM to 6 PM, with a focus session marked above it." style="width: 100%; height: auto; border: 1px solid rgba(31, 30, 29, 0.15); border-radius: 12px; box-sizing: border-box; display: block">
+    </section>
+
+    <section id="new-in-nidus" style="border-top: 1px solid rgba(31, 30, 29, 0.15)">
+      <div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 80px clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 40px">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px 32px">
+          <h2 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(34px, 4.2vw, 48px); line-height: 1.15">New in Nidus 0.8</h2>
+          <a href="updates/#nidus" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">All release notes <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 32px 48px">
+          <div style="border-top: 1px solid rgba(31, 30, 29, 0.3); padding-top: 24px; display: flex; flex-direction: column; gap: 12px">
+            <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Time at the bench counts</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 23px; color: #5E5D59; text-wrap: pretty">Label time away from the Mac as Bench, Meeting, Seminar or Lunch, and it counts where it belongs. Your calendar sits above the day&rsquo;s ribbon, read while you look and never stored.</p>
+          </div>
+          <div style="border-top: 1px solid rgba(31, 30, 29, 0.3); padding-top: 24px; display: flex; flex-direction: column; gap: 12px">
+            <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Review Work, and search</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 23px; color: #5E5D59; text-wrap: pretty">See what counted as Work and the rule behind each line. Search the pages, documents and goals of every day kept on your Mac: which paper was I reading on Tuesday?</p>
+          </div>
+          <div style="border-top: 1px solid rgba(31, 30, 29, 0.3); padding-top: 24px; display: flex; flex-direction: column; gap: 12px">
+            <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 24px; line-height: 31px">Targets, allowances, a lab log</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 23px; color: #5E5D59; text-wrap: pretty">Give Work a daily target and News a daily allowance, get a short card at the end of the day, and export any day as a Markdown lab log.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="software" style="border-top: 1px solid rgba(31, 30, 29, 0.15)">
       <div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 80px clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 40px">
-        <h2 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(34px, 4.2vw, 48px); line-height: 1.15">Software</h2>
+        <div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+          <h2 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: clamp(34px, 4.2vw, 48px); line-height: 1.15">Small software that takes root.</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 27px; text-wrap: pretty">Solanum makes small, thoughtfully crafted software for scientists doing real work. Built not for profit, with privacy and the Mac in mind.</p>
+        </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px">
 
           <article style="background: #FFFFFF; border: 1px solid rgba(31, 30, 29, 0.15); border-radius: 12px; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
-            <img src="assets/capsid-icon-512.png" alt="Capsid icon: a slate icosahedral shell inside the Solanum ring on a clay tile." style="width: 96px; height: 96px; border-radius: 22%; display: block; margin-bottom: 8px">
-            <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 32px; line-height: 38px">Capsid</h3>
-            <p style="margin: 0; max-width: 440px; text-wrap: pretty">Claude Science as a real Mac app: one native window, and a small glass panel that shows when a session is working.</p>
-            <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #5E5D59">macOS app</div>
-            <a href="capsid/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">About Capsid <span aria-hidden="true">&rarr;</span></a>
-          </article>
-
-          <article style="background: #FFFFFF; border: 1px solid rgba(31, 30, 29, 0.15); border-radius: 12px; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
-            <img src="assets/nidus-icon.png" alt="Nidus icon: five ribbons pinwheeled inside a broken ring, on a yellow tile." style="width: 96px; height: 96px; border-radius: 22%; display: block; margin-bottom: 8px">
+            <img src="assets/nidus-icon.png" alt="" style="width: 96px; height: 96px; border-radius: 22%; display: block; margin-bottom: 8px">
             <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 32px; line-height: 38px">Nidus</h3>
             <p style="margin: 0; max-width: 440px; text-wrap: pretty">Blocks the apps and websites that pull you away, for as long as you say, and shows where the rest of your day went.</p>
-            <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #5E5D59">macOS menu bar app</div>
+            <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #5E5D59">macOS menu bar app &middot; 0.8.5</div>
             <a href="nidus/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">About Nidus <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article style="background: transparent; border: 1px dashed rgba(31, 30, 29, 0.3); border-radius: 12px; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+            <img src="assets/capsid-icon-512.png" alt="" style="width: 96px; height: 96px; border-radius: 22%; display: block; margin-bottom: 8px; filter: grayscale(0.7); opacity: 0.8">
+            <h3 style="margin: 0; font-family: 'Anthropic Serif', Georgia, 'Times New Roman', Times, serif; font-weight: 400; font-size: 32px; line-height: 38px">Capsid</h3>
+            <p style="margin: 0; max-width: 440px; text-wrap: pretty; color: #5E5D59">A native Mac app for Claude Science. The standalone Claude Science app closes on December 16, 2026, as it moves into Claude, and Capsid closes with it.</p>
+            <div style="font-family: 'Anthropic Mono', 'JetBrains Mono', 'SF Mono', Monaco, 'Courier New', monospace; font-size: 12px; line-height: 19px; color: #73726C">Retired &middot; September&ndash;December 2026</div>
+            <a href="capsid/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; line-height: 23px; font-weight: 500">A farewell to Capsid <span aria-hidden="true">&rarr;</span></a>
           </article>
 
         </div>
@@ -94,8 +123,8 @@ a:focus-visible{outline:2px solid rgba(31,30,29,0.3);outline-offset:3px}
         </div>
       </div>
       <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 24px">
-        <a href="capsid/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Capsid</a>
         <a href="nidus/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Nidus</a>
+        <a href="capsid/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Capsid</a>
         <a href="updates/" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Updates</a>
         <a href="https://github.com/samporter14" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">GitHub</a>
         <a href="mailto:hello@solanum.ltd" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; line-height: 23px">Email</a>
